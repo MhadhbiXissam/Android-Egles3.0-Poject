@@ -1,0 +1,27 @@
+{
+  "buildFiles": [
+    "/home/issam/Desktop/workspace/UEngine/Android-Egles3.0-Poject/GLES3App/app/src/main/cpp/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/usr/bin/ninja",
+      "-C",
+      "/home/issam/Desktop/workspace/UEngine/Android-Egles3.0-Poject/GLES3App/app/.cxx/Debug/n6l545p2/x86_64",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/usr/bin/ninja",
+    "-C",
+    "/home/issam/Desktop/workspace/UEngine/Android-Egles3.0-Poject/GLES3App/app/.cxx/Debug/n6l545p2/x86_64",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "native-lib::@6890427a1f51a3e7e1df": {
+      "artifactName": "native-lib",
+      "abi": "x86_64",
+      "output": "/home/issam/Desktop/workspace/UEngine/Android-Egles3.0-Poject/GLES3App/app/build/intermediates/cxx/Debug/n6l545p2/obj/x86_64/libnative-lib.so",
+      "runtimeFiles": []
+    }
+  }
+}

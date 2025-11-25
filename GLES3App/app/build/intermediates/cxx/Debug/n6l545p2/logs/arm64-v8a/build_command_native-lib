@@ -1,0 +1,4 @@
+/usr/bin/ninja \
+  -C \
+  /home/issam/Desktop/workspace/UEngine/Android-Egles3.0-Poject/GLES3App/app/.cxx/Debug/n6l545p2/arm64-v8a \
+  native-lib

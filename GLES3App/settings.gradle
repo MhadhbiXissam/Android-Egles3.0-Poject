@@ -1,0 +1,2 @@
+rootProject.name = "GLES3App"
+include(":app")

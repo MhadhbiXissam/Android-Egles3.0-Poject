@@ -1,0 +1,3 @@
+ninja: Entering directory `/home/issam/Desktop/workspace/UEngine/Android-Egles3.0-Poject/GLES3App/app/.cxx/Debug/n6l545p2/x86_64'
+[1/2] Building C object CMakeFiles/native-lib.dir/native-lib.c.o
+[2/2] Linking C shared library /home/issam/Desktop/workspace/UEngine/Android-Egles3.0-Poject/GLES3App/app/build/intermediates/cxx/Debug/n6l545p2/obj/x86_64/libnative-lib.so
